@@ -1,0 +1,7 @@
+* text=auto eol=lf
+# Preserve exact bytes for the release fingerprints.
+/deliver-v2/* -text
+/sync/* -text
+/provenance/timing.csv -text
+*.jpg binary
+*.png binary

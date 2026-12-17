@@ -1,0 +1,24 @@
+# The public repository is an allowlist. Keep production media local.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/CREDITS.md
+!/provenance/
+!/sound.py
+!/v2/
+!/sync/
+!/deliver-v2/
+/deliver-v2/*
+!/deliver-v2/Suno.png
+!/deliver-v2/The Sky Is Open.jpg
+!/deliver-v2/The Sky Is Open.en.srt
+!/deliver-v2/YouTube.txt
+__pycache__/
+*.pyc
+*.wav
+*.mov
+*.mp4
+*.webm
+.env

@@ -1,0 +1,381 @@
+{
+  "title": "The Sky Is Open (Nancy Grace Roman)",
+  "version": "Second cut",
+  "project": "Paul Carver Tiffany III",
+  "lyrics": "ChatGPT 6.2",
+  "video_production": "Astra 6.3",
+  "song_produced_in": "Suno 6.1",
+  "take": 2,
+  "clip_id": "7fc73665-8ca4-46a0-a301-655531a28846",
+  "license": "CC-BY-4.0",
+  "scope": "See CREDITS.md for attribution and third-party material. A file hash is not a license.",
+  "master": {
+    "duration_seconds": 263.2,
+    "frames": 7896,
+    "frames_per_second": 30,
+    "pixels": [
+      3840,
+      2160
+    ],
+    "audio": "48000 Hz stereo signed 16-bit little-endian interleaved PCM",
+    "sample_frames": 12633600,
+    "source_and_master_pcm_sha256": "ea405aabdea5e01331a7a6283bc1e668044c0125879c9ef4b9d58edb201ba264",
+    "checked_cuts": 30,
+    "max_absolute_delta_ms": 15.67
+  },
+  "files": [
+    {
+      "path": "audio/The Sky Is Open (Nancy Grace Roman).wav",
+      "role": "Suno 6.1, Take 2",
+      "published": false,
+      "bytes": 50548222,
+      "sha256": "c6b2ae2208db0614408ecee696cb11258b1143a5831a60495407cc4aa3cefcee",
+      "source": "https://suno.com/song/7fc73665-8ca4-46a0-a301-655531a28846"
+    },
+    {
+      "path": "deliver-v2/Suno.png",
+      "role": "Suno cover",
+      "published": true,
+      "bytes": 2414403,
+      "sha256": "ee06c37a080a043f52177d8233794237bfc1f4c68a413db0abc635b6717523f5",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "deliver-v2/The Sky Is Open - 1080p.mp4",
+      "role": "1080p viewing copy",
+      "published": false,
+      "bytes": 425377692,
+      "sha256": "2eb5659d7d36ecaac971dd5bf9e3b40b96f1c0410ee40a584976d809e7d2d426"
+    },
+    {
+      "path": "deliver-v2/The Sky Is Open.en.srt",
+      "role": "English captions",
+      "published": true,
+      "bytes": 4081,
+      "sha256": "4858892db079d921098aefb264ce0d82f30a8d2547f33ebdddc9f3b0f87c5dd2"
+    },
+    {
+      "path": "deliver-v2/The Sky Is Open.jpg",
+      "role": "YouTube thumbnail",
+      "published": true,
+      "bytes": 450737,
+      "sha256": "ec31a7e032b3fd75d1d0f04be5a3c9e5b8962eabdac294734fb7d33426067cac",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "deliver-v2/The Sky Is Open.mov",
+      "role": "4K second cut",
+      "published": false,
+      "bytes": 2364876215,
+      "sha256": "2c43beb902415e71902542201128e6dbfec67f7d113f06ee8e3aeca7958095bb"
+    },
+    {
+      "path": "deliver-v2/YouTube.txt",
+      "role": "YouTube publication copy",
+      "published": true,
+      "bytes": 4672,
+      "sha256": "8ed4457af49206fd2fa142bff3655ce3d88ea308d5a3a5fbf10a1c647aa12fbf"
+    },
+    {
+      "path": "sync/analysis_sections.json",
+      "role": "Supplied synchronization reference",
+      "published": true,
+      "bytes": 2153,
+      "sha256": "486a18c2b6d878308bfd22e0d7e3d64be0ee4626e5193b01e7b5cb9c8740257e"
+    },
+    {
+      "path": "sync/beats.csv",
+      "role": "Supplied synchronization reference",
+      "published": true,
+      "bytes": 18826,
+      "sha256": "210488bcc547e27623feacca24dbd549b2dcb5be90373d4d015ecf10de5eed74"
+    },
+    {
+      "path": "sync/director_cues.csv",
+      "role": "Supplied synchronization reference",
+      "published": true,
+      "bytes": 901,
+      "sha256": "37310adaa2b51d38dac886ddecfab505516662e4434a0b9c41df361525fd1a70"
+    },
+    {
+      "path": "sync/downbeats.csv",
+      "role": "Supplied synchronization reference",
+      "published": true,
+      "bytes": 4736,
+      "sha256": "989ad9632b2ce224c11c5976fdadf1c31429a84e01d6872d8bf0120d8f6af610"
+    },
+    {
+      "path": "sync/karaoke_words.json",
+      "role": "Supplied synchronization reference",
+      "published": true,
+      "bytes": 42736,
+      "sha256": "cde9236b10b3848258e6469e80ed35d1b04814ca91aba66e8bab0a5dd52bd336"
+    },
+    {
+      "path": "sync/lyrics_draft.srt",
+      "role": "Supplied synchronization reference",
+      "published": true,
+      "bytes": 3721,
+      "sha256": "95df80840c34bcb5c860ae68395358a90187daeac1bfcdf3d16b2cbe885e9a81"
+    },
+    {
+      "path": "sync/README.md",
+      "role": "Supplied synchronization reference",
+      "published": true,
+      "bytes": 2148,
+      "sha256": "e57f500b2e6b9f404aa3f375ff8a2cc30c9a94855f5519fad9654320dd533458"
+    },
+    {
+      "path": "media/build.mp4",
+      "role": "NASA footage or animation",
+      "published": false,
+      "bytes": 155277029,
+      "sha256": "1c6370bd4aceaf88b609788ff27ba9e92d94c58f3c118129b5cc5b24b589f8de",
+      "source": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014900/a014939/14939_ObservatoryIntegrationMulti_OneMinute_4k.mp4"
+    },
+    {
+      "path": "media/c.jpg",
+      "role": "Roman observation",
+      "published": false,
+      "bytes": 32703391,
+      "sha256": "0536665060477a7e4bd5404770ab75958365ad944278b4661224fb9d5e5e8fa3",
+      "source": "https://assets.science.nasa.gov/content/dam/science/missions/rst/releases/2026/12/STScI-01M9127D0NP9VQR3GVYXKY7AYM.jpg",
+      "pixels": [
+        6000,
+        3731
+      ]
+    },
+    {
+      "path": "media/clouds",
+      "role": "Earth texture",
+      "published": false,
+      "bytes": 226113,
+      "sha256": "5f9612e4f4040975a195dd0d14e89c9ba72bd6bdd22e1454db4fcefb92d37d38",
+      "source": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/textures/planets/earth_clouds_1024.png"
+    },
+    {
+      "path": "media/earth",
+      "role": "Earth texture",
+      "published": false,
+      "bytes": 512606,
+      "sha256": "2faa400d1eade3bc44caf6750d1b772bd9bbb6d87362c02bc7c3304e78fa0a9d",
+      "source": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/textures/planets/earth_atmos_2048.jpg"
+    },
+    {
+      "path": "media/f.jpg",
+      "role": "Roman observation",
+      "published": false,
+      "bytes": 37841875,
+      "sha256": "d553f5b4998f69224242c05937ad526152d7a6e81f521a445dab6f8cb57c7b5e",
+      "source": "https://assets.science.nasa.gov/content/dam/science/missions/rst/releases/2026/12/STScI-01M90ZZTSTZEH4SZN6SVCJZVN4.jpg",
+      "pixels": [
+        7559,
+        4994
+      ]
+    },
+    {
+      "path": "media/fly.mp4",
+      "role": "NASA footage or animation",
+      "published": false,
+      "bytes": 51625699,
+      "sha256": "4ca2dee552a26585e0e0a5857162db907bcd20c767c2bfcde3c30d6d4d322a02",
+      "source": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014900/a014950/14950_Galaxies_FlyThrough_1080.mp4"
+    },
+    {
+      "path": "media/g.jpg",
+      "role": "Roman observation",
+      "published": false,
+      "bytes": 26407473,
+      "sha256": "847e7a2973340bcfd7a2f529f114197ba0bf5f347dceac28af16896e9b2a2dd0",
+      "source": "https://assets.science.nasa.gov/content/dam/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg",
+      "pixels": [
+        3617,
+        4000
+      ]
+    },
+    {
+      "path": "media/inspect.mp4",
+      "role": "NASA footage or animation",
+      "published": false,
+      "bytes": 416762115,
+      "sha256": "97f8f861e970241696b8b60852967c2a7a01dd4ca68589e9f269b18a5e3a4220",
+      "source": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014900/a014960/Ashley_Wilhelm_Inspects_Romans_Internal_Half.mp4"
+    },
+    {
+      "path": "media/lift.mp4",
+      "role": "NASA footage or animation",
+      "published": false,
+      "bytes": 316871232,
+      "sha256": "aead31629f0e2a3ae418bdce923f2b2126b49081a35234b964a4b795c4d74829",
+      "source": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a015000/a015089/ROMAN_WRAP_WIDE_1080.mp4"
+    },
+    {
+      "path": "media/n11.jpg",
+      "role": "NASA archival photograph",
+      "published": false,
+      "bytes": 4157660,
+      "sha256": "cf77311f86cca71c188fcb6d10eeacf727891ce88956b641d01a002f789e234a",
+      "source": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/people/nancy-grace-roman/NGR_11.jpg",
+      "pixels": [
+        2328,
+        2908
+      ]
+    },
+    {
+      "path": "media/n14.jpg",
+      "role": "NASA archival photograph",
+      "published": false,
+      "bytes": 3724857,
+      "sha256": "c50ab1237e3b1a6dda2ca10f2e42518f7e6928c7abdf056fa8688eb7231a2c1c",
+      "source": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/people/nancy-grace-roman/NGR_14.jpg",
+      "pixels": [
+        3435,
+        2610
+      ]
+    },
+    {
+      "path": "media/n15.jpg",
+      "role": "NASA archival photograph",
+      "published": false,
+      "bytes": 883548,
+      "sha256": "2ceb41ea059ea39f4f58ac0fd0afc00c771c19a414d9cc909546cacd51cc421a",
+      "source": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/people/nancy-grace-roman/NGR_15.jpg",
+      "pixels": [
+        2609,
+        2526
+      ]
+    },
+    {
+      "path": "media/n6.jpg",
+      "role": "NASA archival photograph",
+      "published": false,
+      "bytes": 1170427,
+      "sha256": "a9eea4f6703ad908afd604de33e214192249c7b8aead2b5debf9743ac4c29261",
+      "source": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/people/nancy-grace-roman/NGR_06.jpg",
+      "pixels": [
+        4127,
+        2818
+      ]
+    },
+    {
+      "path": "media/n9.jpg",
+      "role": "NASA archival photograph",
+      "published": false,
+      "bytes": 4345959,
+      "sha256": "da53b1a2f824af6da235ca9200055515186c8813c56cda5317836b3ec964c6b5",
+      "source": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/people/nancy-grace-roman/NGR_09.jpg",
+      "pixels": [
+        4500,
+        3427
+      ]
+    },
+    {
+      "path": "media/night",
+      "role": "Earth texture",
+      "published": false,
+      "bytes": 410160,
+      "sha256": "0564fa57f5fade2f65e56d3ad59b3c6bf5e32c44f60370a3e46fd367b0cabaee",
+      "source": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/textures/planets/earth_lights_2048.png"
+    },
+    {
+      "path": "media/o.jpg",
+      "role": "Roman observation",
+      "published": false,
+      "bytes": 34966723,
+      "sha256": "27eb40e3c71bbcd3cb7545e4c5b511878107b7df2957d293706c5ecc87d950cd",
+      "source": "https://assets.science.nasa.gov/content/dam/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg",
+      "pixels": [
+        6695,
+        7000
+      ]
+    },
+    {
+      "path": "media/space.mp4",
+      "role": "NASA footage or animation",
+      "published": false,
+      "bytes": 54076777,
+      "sha256": "6dbfccb9757ac43eb1fdfc587f02fb2d64f910236db40e5c4d12f0d5630b3f30",
+      "source": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014300/a014359/RSTPrimary_2023_BP1_4k_30fps_h264.mp4"
+    },
+    {
+      "path": "media/tips.webm",
+      "role": "NASA footage or animation",
+      "published": false,
+      "bytes": 51264991,
+      "sha256": "46bb7d64d7c0fb81a62f6271a975367f5f184fa0f106e354b6083ce848b0309c",
+      "source": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014900/a014960/Roman_Mirror_Tips_4k.webm"
+    },
+    {
+      "path": "media/eye.png",
+      "role": "OpenAI-generated scene artwork",
+      "published": false,
+      "bytes": 2084499,
+      "sha256": "c4e44e8360ac405d184e3013c219880ad080f803c54e699fbf3b19e554132b9f",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "media/insert.png",
+      "role": "OpenAI-generated scene artwork",
+      "published": false,
+      "bytes": 1773354,
+      "sha256": "97a66340f7b8bd3d2f0b00038c5676f49ba364a18923a55ac0144f33a44bae11",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "media/family.png",
+      "role": "OpenAI-generated scene artwork",
+      "published": false,
+      "bytes": 2058550,
+      "sha256": "94c18417b0e4e57b3707b2e226f5a49f0fa82a455ab5fe92bad20a222a016890",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "media/glass.png",
+      "role": "OpenAI-generated scene artwork",
+      "published": false,
+      "bytes": 1913502,
+      "sha256": "89c07bd3b7c7df063e573a69e7b802290aed149493b1261e479af64cb49787d6",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "media/wide.png",
+      "role": "OpenAI-generated scene artwork",
+      "published": false,
+      "bytes": 1810093,
+      "sha256": "0ba4dd192a6ee511b7bb4ca964c309f19b4e5b09d5a53864e9c02335745ba4b0",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "media/PhoneScienceLogo.png",
+      "role": "Supplied logo",
+      "published": false,
+      "bytes": 1304228,
+      "sha256": "acf83adb6d5555d5ef3b09e804476fb58facc2c4c726ff7635c8cab8cec8a279",
+      "pixels": [
+        1774,
+        887
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "metadata": {
+    "title": "The Sky Is Open (Nancy Grace Roman)",
+    "take": 2,
+    "suno_clip_id": "7fc73665-8ca4-46a0-a301-655531a28846",
+    "model": "v6.1",
+    "song_url": "https://suno.com/song/7fc73665-8ca4-46a0-a301-655531a28846",
+    "duration_s": 263.2,
+    "bpm": 175,
+    "key": "D minor",
+    "time_signature": "4/4",
+    "source": "Suno audio analysis and lyrics alignment, retrieved for selected clip. Original 351 alignment fragments joined into words using spaces/newlines; times rounded to milliseconds. No listening-based validation."
+  },
+  "sections": [
+    {
+      "start_s": 0,
+      "end_s": 11.16,
+      "label": "A"
+    },
+    {
+      "start_s": 11.16,
+      "end_s": 16.88,
+      "label": "A"
+    },
+    {
+      "start_s": 16.88,
+      "end_s": 22.36,
+      "label": "A"
+    },
+    {
+      "start_s": 22.36,
+      "end_s": 32.28,
+      "label": "A"
+    },
+    {
+      "start_s": 32.28,
+      "end_s": 44.36,
+      "label": "A"
+    },
+    {
+      "start_s": 44.36,
+      "end_s": 53.76,
+      "label": "A"
+    },
+    {
+      "start_s": 53.76,
+      "end_s": 76.4,
+      "label": "B"
+    },
+    {
+      "start_s": 76.4,
+      "end_s": 93.68,
+      "label": "B"
+    },
+    {
+      "start_s": 93.68,
+      "end_s": 98.6,
+      "label": "B"
+    },
+    {
+      "start_s": 98.6,
+      "end_s": 121.04,
+      "label": "B"
+    },
+    {
+      "start_s": 121.04,
+      "end_s": 134.44,
+      "label": "A"
+    },
+    {
+      "start_s": 134.44,
+      "end_s": 153.8,
+      "label": "B"
+    },
+    {
+      "start_s": 153.8,
+      "end_s": 167.44,
+      "label": "A"
+    },
+    {
+      "start_s": 167.44,
+      "end_s": 178.4,
+      "label": "B"
+    },
+    {
+      "start_s": 178.4,
+      "end_s": 200.28,
+      "label": "B"
+    },
+    {
+      "start_s": 200.28,
+      "end_s": 210.28,
+      "label": "A"
+    },
+    {
+      "start_s": 210.28,
+      "end_s": 221.76,
+      "label": "B"
+    },
+    {
+      "start_s": 221.76,
+      "end_s": 238.76,
+      "label": "B"
+    },
+    {
+      "start_s": 238.76,
+      "end_s": 255.28,
+      "label": "B"
+    },
+    {
+      "start_s": 255.28,
+      "end_s": 263.2,
+      "label": "A"
+    }
+  ]
+}

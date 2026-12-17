@@ -1,0 +1,77 @@
+Proposed title
+
+The Sky Is Open | Nancy Grace Roman’s Universe in 4K · Music Video
+
+Description
+
+What if the star you saw last night is brighter tonight?
+
+Nancy Grace Roman helped bring the Hubble Space Telescope into existence. Now the observatory that bears her name has captured some 300 million stars in a single mosaic of the Milky Way’s heart. You’ll see part of that mosaic as the first chorus reaches “three hundred million stars.”
+
+Look again tomorrow. The change might be the clue.
+
+Do science from your phone. No coding skills needed.
+https://github.com/PaulTiffany/PhoneScience
+
+See how we made the video, trace the telescope images and check the credits.
+https://github.com/PaulTiffany/TheSkyIsOpen
+
+Start with Galileo’s rolling ball. Try his measurements, run a test on a remote computer through GitHub Actions, and decide what the numbers tell you. Phone Science is free and open source. AI is optional. No paid AI subscription is required.
+https://github.com/PaulTiffany/PhoneScience/blob/main/docs/START_HERE.md
+
+Explore Roman’s first images, released December 7, 2026
+https://science.nasa.gov/mission/roman-space-telescope/first-images/
+
+Roman commissioning data became public at the Mikulski Archive for Space Telescopes on December 8, 2026.
+https://archive.stsci.edu/missions-and-data/roman
+
+00:00 Nancy Grace Roman
+00:32 The mirror moves
+00:42 Light through the telescope
+00:54 The sky opens
+01:38 Carina, Fornax A and changing light
+02:14 Between galaxies
+02:35 Phone Science
+02:58 Orion and a ringed world
+03:14 Eclipse and a sea of stars
+03:31 Earth
+03:50 A new observer
+04:04 The invitation
+
+“The Sky Is Open (Nancy Grace Roman)” • Take 2
+A project by Paul Carver Tiffany III
+Lyrics by ChatGPT 6.2
+Video production by Astra 6.3
+Song produced in Suno 6.1
+https://suno.com/song/7fc73665-8ca4-46a0-a301-655531a28846
+
+© 2026 Paul Carver Tiffany III. Original contributions are licensed under CC BY 4.0 to the extent of the rights he controls. Third-party materials retain their own terms.
+https://creativecommons.org/licenses/by/4.0/
+
+Images and film
+
+Nancy Grace Roman photographs courtesy of NASA, including her work at Goddard, the Orbiting Astronomical Observatory console, a briefing with Buzz Aldrin, a conversation with Robert C. Cameron, and a Hubble model.
+https://science.nasa.gov/gallery/nancy-grace-roman/
+
+Roman infrared observations courtesy of NASA, STScI, Caltech/IPAC. Image processing by Joseph DePasquale and Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI) and Maxime Rizzo (NASA-GSFC). The film shows details from these mosaics.
+https://science.nasa.gov/asset/roman/galactic-center/
+https://science.nasa.gov/asset/roman/carina-nebula-complex/
+https://science.nasa.gov/asset/roman/fornax-a/
+https://science.nasa.gov/asset/roman/orion-nebula/
+
+NASA Goddard Space Flight Center / Scientific Visualization Studio
+• Roman mirror and inspection footage, Sophia Roberts and Scott Wiessinger, SVS 14960
+• Observatory integration, Sophia Roberts, Scott Wiessinger, Rob Andreoli and John D. Philyaw, SVS 14939
+• Launch highlights, Paul Morris, NASA Goddard and Kennedy Space Centers, SVS 15089
+• Roman spacecraft concept, Adriana Manrique Gutierrez, Jonathan North, Scott Wiessinger, Michael Lentz and Claire Andreoli, SVS 14359
+• Flying Through Galaxies, Adriana Manrique Gutierrez, Scott Wiessinger and Walt Feimer, SVS 14950
+https://science.nasa.gov/svs/galleries/nancy-grace-roman-space-telescope/
+
+The nebula flight, spiral galaxy, cosmic web, ringed planet, eclipse, star cluster and return to Earth are artistic visualizations. The transit, microlensing and variable-star light curves are illustrative, with time and scale compressed. A transit blocks light. Microlensing magnifies a more distant source. The star cluster illustrates the chorus. The count of 300 million stars refers to the Galactic Center mosaic seen earlier. The family’s sky notes are fictional. Earth textures via the three.js examples.
+https://github.com/mrdoob/three.js/tree/dev/examples/textures/planets
+
+The family scenes use OpenAI-generated stills and original compositing. The phone screens are recreations. The bridge uses Galileo’s recorded distances from Phone Science and the workflow shown in PhoneScienceTest. The example tests how a ball rolls downhill. You can use the same approach to investigate a question of your own.
+https://github.com/PaulTiffany/PhoneScience/tree/main/docs/examples/first-experiment
+https://github.com/PaulTiffany/PhoneScienceTest/actions/runs/48647318995
+
+Independent production. NASA did not produce or sponsor this music video and does not endorse Phone Science.

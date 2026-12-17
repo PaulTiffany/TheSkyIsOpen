@@ -1,0 +1,2081 @@
+{
+  "metadata": {
+    "title": "The Sky Is Open (Nancy Grace Roman)",
+    "take": 2,
+    "suno_clip_id": "7fc73665-8ca4-46a0-a301-655531a28846",
+    "model": "v6.1",
+    "song_url": "https://suno.com/song/7fc73665-8ca4-46a0-a301-655531a28846",
+    "duration_s": 263.2,
+    "bpm": 175,
+    "key": "D minor",
+    "time_signature": "4/4",
+    "source": "Suno audio analysis and lyrics alignment, retrieved for selected clip. Original 351 alignment fragments joined into words using spaces/newlines; times rounded to milliseconds. No listening-based validation."
+  },
+  "lines": [
+    {
+      "line": 1,
+      "text": "She dreamed of mirrors past the blue",
+      "start_ms": 11605,
+      "end_ms": 13855,
+      "words": [
+        {
+          "text": "She",
+          "start_ms": 11605,
+          "end_ms": 11845
+        },
+        {
+          "text": "dreamed",
+          "start_ms": 11853,
+          "end_ms": 12224
+        },
+        {
+          "text": "of",
+          "start_ms": 12224,
+          "end_ms": 12384
+        },
+        {
+          "text": "mirrors",
+          "start_ms": 12400,
+          "end_ms": 12960
+        },
+        {
+          "text": "past",
+          "start_ms": 13023,
+          "end_ms": 13343
+        },
+        {
+          "text": "the",
+          "start_ms": 13385,
+          "end_ms": 13485
+        },
+        {
+          "text": "blue",
+          "start_ms": 13485,
+          "end_ms": 13855
+        }
+      ]
+    },
+    {
+      "line": 2,
+      "text": "When few would listen to her plans",
+      "start_ms": 17096,
+      "end_ms": 19639,
+      "words": [
+        {
+          "text": "When",
+          "start_ms": 17096,
+          "end_ms": 17314
+        },
+        {
+          "text": "few",
+          "start_ms": 17314,
+          "end_ms": 17600
+        },
+        {
+          "text": "would",
+          "start_ms": 17631,
+          "end_ms": 17789
+        },
+        {
+          "text": "listen",
+          "start_ms": 17789,
+          "end_ms": 18418
+        },
+        {
+          "text": "to",
+          "start_ms": 18454,
+          "end_ms": 18667
+        },
+        {
+          "text": "her",
+          "start_ms": 18823,
+          "end_ms": 19095
+        },
+        {
+          "text": "plans",
+          "start_ms": 19224,
+          "end_ms": 19639
+        }
+      ]
+    },
+    {
+      "line": 3,
+      "text": "She made a place among the stars",
+      "start_ms": 22559,
+      "end_ms": 25189,
+      "words": [
+        {
+          "text": "She",
+          "start_ms": 22559,
+          "end_ms": 22764
+        },
+        {
+          "text": "made",
+          "start_ms": 22764,
+          "end_ms": 23120
+        },
+        {
+          "text": "a",
+          "start_ms": 23173,
+          "end_ms": 23320
+        },
+        {
+          "text": "place",
+          "start_ms": 23320,
+          "end_ms": 23912
+        },
+        {
+          "text": "among",
+          "start_ms": 23912,
+          "end_ms": 24334
+        },
+        {
+          "text": "the",
+          "start_ms": 24343,
+          "end_ms": 24679
+        },
+        {
+          "text": "stars",
+          "start_ms": 24679,
+          "end_ms": 25189
+        }
+      ]
+    },
+    {
+      "line": 4,
+      "text": "For instruments built by human hands",
+      "start_ms": 26907,
+      "end_ms": 30546,
+      "words": [
+        {
+          "text": "For",
+          "start_ms": 26907,
+          "end_ms": 27147
+        },
+        {
+          "text": "instruments",
+          "start_ms": 27757,
+          "end_ms": 28504
+        },
+        {
+          "text": "built",
+          "start_ms": 28608,
+          "end_ms": 29008
+        },
+        {
+          "text": "by",
+          "start_ms": 29121,
+          "end_ms": 29409
+        },
+        {
+          "text": "human",
+          "start_ms": 29562,
+          "end_ms": 30091
+        },
+        {
+          "text": "hands",
+          "start_ms": 30146,
+          "end_ms": 30546
+        }
+      ]
+    },
+    {
+      "line": 5,
+      "text": "And now the mirror bears her name",
+      "start_ms": 32203,
+      "end_ms": 34548,
+      "words": [
+        {
+          "text": "And",
+          "start_ms": 32203,
+          "end_ms": 32367
+        },
+        {
+          "text": "now",
+          "start_ms": 32367,
+          "end_ms": 32607
+        },
+        {
+          "text": "the",
+          "start_ms": 32621,
+          "end_ms": 32861
+        },
+        {
+          "text": "mirror",
+          "start_ms": 32897,
+          "end_ms": 33621
+        },
+        {
+          "text": "bears",
+          "start_ms": 33686,
+          "end_ms": 33950
+        },
+        {
+          "text": "her",
+          "start_ms": 33950,
+          "end_ms": 34228
+        },
+        {
+          "text": "name",
+          "start_ms": 34228,
+          "end_ms": 34548
+        }
+      ]
+    },
+    {
+      "line": 6,
+      "text": "A million miles from home",
+      "start_ms": 35491,
+      "end_ms": 37289,
+      "words": [
+        {
+          "text": "A",
+          "start_ms": 35491,
+          "end_ms": 35571
+        },
+        {
+          "text": "million",
+          "start_ms": 35680,
+          "end_ms": 36314
+        },
+        {
+          "text": "miles",
+          "start_ms": 36314,
+          "end_ms": 36691
+        },
+        {
+          "text": "from",
+          "start_ms": 36691,
+          "end_ms": 36969
+        },
+        {
+          "text": "home",
+          "start_ms": 36969,
+          "end_ms": 37289
+        }
+      ]
+    },
+    {
+      "line": 7,
+      "text": "Nancy Grace, the light came in",
+      "start_ms": 37890,
+      "end_ms": 39980,
+      "words": [
+        {
+          "text": "Nancy",
+          "start_ms": 37890,
+          "end_ms": 38360
+        },
+        {
+          "text": "Grace,",
+          "start_ms": 38360,
+          "end_ms": 39027
+        },
+        {
+          "text": "the",
+          "start_ms": 38946,
+          "end_ms": 39027
+        },
+        {
+          "text": "light",
+          "start_ms": 39027,
+          "end_ms": 39390
+        },
+        {
+          "text": "came",
+          "start_ms": 39390,
+          "end_ms": 39773
+        },
+        {
+          "text": "in",
+          "start_ms": 39799,
+          "end_ms": 39980
+        }
+      ],
+      "review_note": "Grace, and the share an alignment token; overlapping timings."
+    },
+    {
+      "line": 8,
+      "text": "Look how far your dream has flown",
+      "start_ms": 40621,
+      "end_ms": 42822,
+      "words": [
+        {
+          "text": "Look",
+          "start_ms": 40621,
+          "end_ms": 40806
+        },
+        {
+          "text": "how",
+          "start_ms": 40806,
+          "end_ms": 41087
+        },
+        {
+          "text": "far",
+          "start_ms": 41087,
+          "end_ms": 41396
+        },
+        {
+          "text": "your",
+          "start_ms": 41656,
+          "end_ms": 41821
+        },
+        {
+          "text": "dream",
+          "start_ms": 41821,
+          "end_ms": 42169
+        },
+        {
+          "text": "has",
+          "start_ms": 42169,
+          "end_ms": 42445
+        },
+        {
+          "text": "flown",
+          "start_ms": 42445,
+          "end_ms": 42822
+        }
+      ]
+    },
+    {
+      "line": 9,
+      "text": "A little patch of heaven",
+      "start_ms": 43247,
+      "end_ms": 44616,
+      "words": [
+        {
+          "text": "A",
+          "start_ms": 43247,
+          "end_ms": 43327
+        },
+        {
+          "text": "little",
+          "start_ms": 43400,
+          "end_ms": 43750
+        },
+        {
+          "text": "patch",
+          "start_ms": 43750,
+          "end_ms": 43936
+        },
+        {
+          "text": "of",
+          "start_ms": 43936,
+          "end_ms": 44074
+        },
+        {
+          "text": "heaven",
+          "start_ms": 44074,
+          "end_ms": 44616
+        }
+      ]
+    },
+    {
+      "line": 10,
+      "text": "A hundred windows wide",
+      "start_ms": 45905,
+      "end_ms": 47281,
+      "words": [
+        {
+          "text": "A",
+          "start_ms": 45905,
+          "end_ms": 45985
+        },
+        {
+          "text": "hundred",
+          "start_ms": 46017,
+          "end_ms": 46406
+        },
+        {
+          "text": "windows",
+          "start_ms": 46406,
+          "end_ms": 46827
+        },
+        {
+          "text": "wide",
+          "start_ms": 46827,
+          "end_ms": 47281
+        }
+      ]
+    },
+    {
+      "line": 11,
+      "text": "The dust begins to loosen",
+      "start_ms": 48665,
+      "end_ms": 50098,
+      "words": [
+        {
+          "text": "The",
+          "start_ms": 48665,
+          "end_ms": 48804
+        },
+        {
+          "text": "dust",
+          "start_ms": 48804,
+          "end_ms": 49111
+        },
+        {
+          "text": "begins",
+          "start_ms": 49111,
+          "end_ms": 49403
+        },
+        {
+          "text": "to",
+          "start_ms": 49403,
+          "end_ms": 49577
+        },
+        {
+          "text": "loosen",
+          "start_ms": 49577,
+          "end_ms": 50098
+        }
+      ]
+    },
+    {
+      "line": 12,
+      "text": "There's a world on either side",
+      "start_ms": 50244,
+      "end_ms": 52362,
+      "words": [
+        {
+          "text": "There's",
+          "start_ms": 50244,
+          "end_ms": 50573
+        },
+        {
+          "text": "a",
+          "start_ms": 50586,
+          "end_ms": 50770
+        },
+        {
+          "text": "world",
+          "start_ms": 50770,
+          "end_ms": 51293
+        },
+        {
+          "text": "on",
+          "start_ms": 51313,
+          "end_ms": 51534
+        },
+        {
+          "text": "either",
+          "start_ms": 51567,
+          "end_ms": 52030
+        },
+        {
+          "text": "side",
+          "start_ms": 52030,
+          "end_ms": 52362
+        }
+      ]
+    },
+    {
+      "line": 13,
+      "text": "The sky is open",
+      "start_ms": 54153,
+      "end_ms": 55429,
+      "words": [
+        {
+          "text": "The",
+          "start_ms": 54153,
+          "end_ms": 54233
+        },
+        {
+          "text": "sky",
+          "start_ms": 54233,
+          "end_ms": 54654
+        },
+        {
+          "text": "is",
+          "start_ms": 54670,
+          "end_ms": 54919
+        },
+        {
+          "text": "open",
+          "start_ms": 54919,
+          "end_ms": 55429
+        }
+      ]
+    },
+    {
+      "line": 14,
+      "text": "Come and look with me",
+      "start_ms": 57087,
+      "end_ms": 58453,
+      "words": [
+        {
+          "text": "Come",
+          "start_ms": 57087,
+          "end_ms": 57407
+        },
+        {
+          "text": "and",
+          "start_ms": 57422,
+          "end_ms": 57611
+        },
+        {
+          "text": "look",
+          "start_ms": 57611,
+          "end_ms": 57934
+        },
+        {
+          "text": "with",
+          "start_ms": 57941,
+          "end_ms": 58231
+        },
+        {
+          "text": "me",
+          "start_ms": 58231,
+          "end_ms": 58453
+        }
+      ]
+    },
+    {
+      "line": 15,
+      "text": "Three hundred million stars",
+      "start_ms": 59403,
+      "end_ms": 61534,
+      "words": [
+        {
+          "text": "Three",
+          "start_ms": 59403,
+          "end_ms": 59774
+        },
+        {
+          "text": "hundred",
+          "start_ms": 59774,
+          "end_ms": 60334
+        },
+        {
+          "text": "million",
+          "start_ms": 60403,
+          "end_ms": 60926
+        },
+        {
+          "text": "stars",
+          "start_ms": 60926,
+          "end_ms": 61534
+        }
+      ]
+    },
+    {
+      "line": 16,
+      "text": "In one great galaxy",
+      "start_ms": 61575,
+      "end_ms": 63435,
+      "words": [
+        {
+          "text": "In",
+          "start_ms": 61575,
+          "end_ms": 61749
+        },
+        {
+          "text": "one",
+          "start_ms": 61749,
+          "end_ms": 61989
+        },
+        {
+          "text": "great",
+          "start_ms": 62003,
+          "end_ms": 62390
+        },
+        {
+          "text": "galaxy",
+          "start_ms": 62390,
+          "end_ms": 63435
+        }
+      ]
+    },
+    {
+      "line": 17,
+      "text": "The sky is open",
+      "start_ms": 65120,
+      "end_ms": 66489,
+      "words": [
+        {
+          "text": "The",
+          "start_ms": 65120,
+          "end_ms": 65209
+        },
+        {
+          "text": "sky",
+          "start_ms": 65209,
+          "end_ms": 65613
+        },
+        {
+          "text": "is",
+          "start_ms": 65625,
+          "end_ms": 65874
+        },
+        {
+          "text": "open",
+          "start_ms": 65874,
+          "end_ms": 66489
+        }
+      ]
+    },
+    {
+      "line": 18,
+      "text": "Let the light come through",
+      "start_ms": 68036,
+      "end_ms": 70618,
+      "words": [
+        {
+          "text": "Let",
+          "start_ms": 68036,
+          "end_ms": 68333
+        },
+        {
+          "text": "the",
+          "start_ms": 68386,
+          "end_ms": 68556
+        },
+        {
+          "text": "light",
+          "start_ms": 68556,
+          "end_ms": 69289
+        },
+        {
+          "text": "come",
+          "start_ms": 69376,
+          "end_ms": 69947
+        },
+        {
+          "text": "through",
+          "start_ms": 70058,
+          "end_ms": 70618
+        }
+      ]
+    },
+    {
+      "line": 19,
+      "text": "The universe has questions",
+      "start_ms": 70639,
+      "end_ms": 72197,
+      "words": [
+        {
+          "text": "The",
+          "start_ms": 70639,
+          "end_ms": 70879
+        },
+        {
+          "text": "universe",
+          "start_ms": 70963,
+          "end_ms": 71059
+        },
+        {
+          "text": "has",
+          "start_ms": 71059,
+          "end_ms": 71477
+        },
+        {
+          "text": "questions",
+          "start_ms": 71477,
+          "end_ms": 72197
+        }
+      ]
+    },
+    {
+      "line": 20,
+      "text": "And the data's there for you",
+      "start_ms": 72487,
+      "end_ms": 74287,
+      "words": [
+        {
+          "text": "And",
+          "start_ms": 72487,
+          "end_ms": 72679
+        },
+        {
+          "text": "the",
+          "start_ms": 72679,
+          "end_ms": 72860
+        },
+        {
+          "text": "data's",
+          "start_ms": 72860,
+          "end_ms": 73373
+        },
+        {
+          "text": "there",
+          "start_ms": 73400,
+          "end_ms": 73800
+        },
+        {
+          "text": "for",
+          "start_ms": 73854,
+          "end_ms": 74047
+        },
+        {
+          "text": "you",
+          "start_ms": 74047,
+          "end_ms": 74287
+        }
+      ]
+    },
+    {
+      "line": 21,
+      "text": "Carina wears a veil of dust",
+      "start_ms": 98758,
+      "end_ms": 101134,
+      "words": [
+        {
+          "text": "Carina",
+          "start_ms": 98758,
+          "end_ms": 99396
+        },
+        {
+          "text": "wears",
+          "start_ms": 99396,
+          "end_ms": 99854
+        },
+        {
+          "text": "a",
+          "start_ms": 99883,
+          "end_ms": 100045
+        },
+        {
+          "text": "veil",
+          "start_ms": 100058,
+          "end_ms": 100494
+        },
+        {
+          "text": "of",
+          "start_ms": 100544,
+          "end_ms": 100813
+        },
+        {
+          "text": "dust",
+          "start_ms": 100814,
+          "end_ms": 101134
+        }
+      ]
+    },
+    {
+      "line": 22,
+      "text": "With newborn suns behind",
+      "start_ms": 101170,
+      "end_ms": 103196,
+      "words": [
+        {
+          "text": "With",
+          "start_ms": 101170,
+          "end_ms": 101500
+        },
+        {
+          "text": "newborn",
+          "start_ms": 101500,
+          "end_ms": 102083
+        },
+        {
+          "text": "suns",
+          "start_ms": 102083,
+          "end_ms": 102526
+        },
+        {
+          "text": "behind",
+          "start_ms": 102716,
+          "end_ms": 103196
+        }
+      ]
+    },
+    {
+      "line": 23,
+      "text": "In Fornax, shells of ancient stars",
+      "start_ms": 104169,
+      "end_ms": 106609,
+      "words": [
+        {
+          "text": "In",
+          "start_ms": 104169,
+          "end_ms": 104285
+        },
+        {
+          "text": "Fornax,",
+          "start_ms": 104285,
+          "end_ms": 105026
+        },
+        {
+          "text": "shells",
+          "start_ms": 104811,
+          "end_ms": 105293
+        },
+        {
+          "text": "of",
+          "start_ms": 105338,
+          "end_ms": 105597
+        },
+        {
+          "text": "ancient",
+          "start_ms": 105597,
+          "end_ms": 106149
+        },
+        {
+          "text": "stars",
+          "start_ms": 106149,
+          "end_ms": 106609
+        }
+      ],
+      "review_note": "Fornax, and shells share an alignment token; overlapping timings."
+    },
+    {
+      "line": 24,
+      "text": "Leave their history outlined",
+      "start_ms": 106680,
+      "end_ms": 109868,
+      "words": [
+        {
+          "text": "Leave",
+          "start_ms": 106680,
+          "end_ms": 106972
+        },
+        {
+          "text": "their",
+          "start_ms": 106972,
+          "end_ms": 107105
+        },
+        {
+          "text": "history",
+          "start_ms": 107105,
+          "end_ms": 107944
+        },
+        {
+          "text": "outlined",
+          "start_ms": 108035,
+          "end_ms": 109868
+        }
+      ],
+      "review_note": "Last letter of outlined shares token with next line."
+    },
+    {
+      "line": 25,
+      "text": "A planet passes out of sight",
+      "start_ms": 109753,
+      "end_ms": 112019,
+      "words": [
+        {
+          "text": "A",
+          "start_ms": 109753,
+          "end_ms": 109868
+        },
+        {
+          "text": "planet",
+          "start_ms": 109868,
+          "end_ms": 110348
+        },
+        {
+          "text": "passes",
+          "start_ms": 110378,
+          "end_ms": 110858
+        },
+        {
+          "text": "out",
+          "start_ms": 111140,
+          "end_ms": 111453
+        },
+        {
+          "text": "of",
+          "start_ms": 111468,
+          "end_ms": 111619
+        },
+        {
+          "text": "sight",
+          "start_ms": 111619,
+          "end_ms": 112019
+        }
+      ],
+      "review_note": "First word shares token with previous line."
+    },
+    {
+      "line": 26,
+      "text": "A distant star grows bright",
+      "start_ms": 112308,
+      "end_ms": 114469,
+      "words": [
+        {
+          "text": "A",
+          "start_ms": 112308,
+          "end_ms": 112388
+        },
+        {
+          "text": "distant",
+          "start_ms": 112453,
+          "end_ms": 112973
+        },
+        {
+          "text": "star",
+          "start_ms": 112973,
+          "end_ms": 113451
+        },
+        {
+          "text": "grows",
+          "start_ms": 113451,
+          "end_ms": 113968
+        },
+        {
+          "text": "bright",
+          "start_ms": 113989,
+          "end_ms": 114469
+        }
+      ]
+    },
+    {
+      "line": 27,
+      "text": "We weigh the worlds we cannot see",
+      "start_ms": 115034,
+      "end_ms": 117541,
+      "words": [
+        {
+          "text": "We",
+          "start_ms": 115034,
+          "end_ms": 115213
+        },
+        {
+          "text": "weigh",
+          "start_ms": 115213,
+          "end_ms": 115694
+        },
+        {
+          "text": "the",
+          "start_ms": 115733,
+          "end_ms": 115895
+        },
+        {
+          "text": "worlds",
+          "start_ms": 115895,
+          "end_ms": 116256
+        },
+        {
+          "text": "we",
+          "start_ms": 116256,
+          "end_ms": 116526
+        },
+        {
+          "text": "cannot",
+          "start_ms": 116526,
+          "end_ms": 117174
+        },
+        {
+          "text": "see",
+          "start_ms": 117174,
+          "end_ms": 117541
+        }
+      ]
+    },
+    {
+      "line": 28,
+      "text": "By what they do to light",
+      "start_ms": 117806,
+      "end_ms": 119759,
+      "words": [
+        {
+          "text": "By",
+          "start_ms": 117806,
+          "end_ms": 117966
+        },
+        {
+          "text": "what",
+          "start_ms": 118095,
+          "end_ms": 118428
+        },
+        {
+          "text": "they",
+          "start_ms": 118476,
+          "end_ms": 118813
+        },
+        {
+          "text": "do",
+          "start_ms": 118820,
+          "end_ms": 119085
+        },
+        {
+          "text": "to",
+          "start_ms": 119150,
+          "end_ms": 119359
+        },
+        {
+          "text": "light",
+          "start_ms": 119359,
+          "end_ms": 119759
+        }
+      ]
+    },
+    {
+      "line": 29,
+      "text": "Come back to the same sky",
+      "start_ms": 120189,
+      "end_ms": 123020,
+      "words": [
+        {
+          "text": "Come",
+          "start_ms": 120189,
+          "end_ms": 120509
+        },
+        {
+          "text": "back",
+          "start_ms": 120814,
+          "end_ms": 121304
+        },
+        {
+          "text": "to",
+          "start_ms": 121863,
+          "end_ms": 122093
+        },
+        {
+          "text": "the",
+          "start_ms": 122094,
+          "end_ms": 122251
+        },
+        {
+          "text": "same",
+          "start_ms": 122251,
+          "end_ms": 122634
+        },
+        {
+          "text": "sky",
+          "start_ms": 122634,
+          "end_ms": 123020
+        }
+      ]
+    },
+    {
+      "line": 30,
+      "text": "And see what time has changed",
+      "start_ms": 123262,
+      "end_ms": 125307,
+      "words": [
+        {
+          "text": "And",
+          "start_ms": 123262,
+          "end_ms": 123498
+        },
+        {
+          "text": "see",
+          "start_ms": 123498,
+          "end_ms": 123899
+        },
+        {
+          "text": "what",
+          "start_ms": 123899,
+          "end_ms": 124049
+        },
+        {
+          "text": "time",
+          "start_ms": 124049,
+          "end_ms": 124413
+        },
+        {
+          "text": "has",
+          "start_ms": 124441,
+          "end_ms": 124747
+        },
+        {
+          "text": "changed",
+          "start_ms": 124747,
+          "end_ms": 125307
+        }
+      ]
+    },
+    {
+      "line": 31,
+      "text": "The pattern tells a story",
+      "start_ms": 126162,
+      "end_ms": 128344,
+      "words": [
+        {
+          "text": "The",
+          "start_ms": 126162,
+          "end_ms": 126339
+        },
+        {
+          "text": "pattern",
+          "start_ms": 126339,
+          "end_ms": 126899
+        },
+        {
+          "text": "tells",
+          "start_ms": 126944,
+          "end_ms": 127374
+        },
+        {
+          "text": "a",
+          "start_ms": 127403,
+          "end_ms": 127532
+        },
+        {
+          "text": "story",
+          "start_ms": 127532,
+          "end_ms": 128344
+        }
+      ]
+    },
+    {
+      "line": 32,
+      "text": "That a picture can't explain",
+      "start_ms": 128469,
+      "end_ms": 130701,
+      "words": [
+        {
+          "text": "That",
+          "start_ms": 128469,
+          "end_ms": 128807
+        },
+        {
+          "text": "a",
+          "start_ms": 128925,
+          "end_ms": 129053
+        },
+        {
+          "text": "picture",
+          "start_ms": 129098,
+          "end_ms": 129577
+        },
+        {
+          "text": "can't",
+          "start_ms": 129577,
+          "end_ms": 130141
+        },
+        {
+          "text": "explain",
+          "start_ms": 130141,
+          "end_ms": 130701
+        }
+      ]
+    },
+    {
+      "line": 33,
+      "text": "The sky is open",
+      "start_ms": 133722,
+      "end_ms": 134959,
+      "words": [
+        {
+          "text": "The",
+          "start_ms": 133722,
+          "end_ms": 133828
+        },
+        {
+          "text": "sky",
+          "start_ms": 133828,
+          "end_ms": 134174
+        },
+        {
+          "text": "is",
+          "start_ms": 134179,
+          "end_ms": 134437
+        },
+        {
+          "text": "open",
+          "start_ms": 134437,
+          "end_ms": 134959
+        }
+      ]
+    },
+    {
+      "line": 34,
+      "text": "Come and look with me",
+      "start_ms": 136612,
+      "end_ms": 137978,
+      "words": [
+        {
+          "text": "Come",
+          "start_ms": 136612,
+          "end_ms": 136932
+        },
+        {
+          "text": "and",
+          "start_ms": 136942,
+          "end_ms": 137213
+        },
+        {
+          "text": "look",
+          "start_ms": 137225,
+          "end_ms": 137512
+        },
+        {
+          "text": "with",
+          "start_ms": 137512,
+          "end_ms": 137759
+        },
+        {
+          "text": "me",
+          "start_ms": 137759,
+          "end_ms": 137978
+        }
+      ]
+    },
+    {
+      "line": 35,
+      "text": "Three hundred million stars",
+      "start_ms": 139005,
+      "end_ms": 141003,
+      "words": [
+        {
+          "text": "Three",
+          "start_ms": 139005,
+          "end_ms": 139338
+        },
+        {
+          "text": "hundred",
+          "start_ms": 139338,
+          "end_ms": 139898
+        },
+        {
+          "text": "million",
+          "start_ms": 139917,
+          "end_ms": 140444
+        },
+        {
+          "text": "stars",
+          "start_ms": 140444,
+          "end_ms": 141003
+        }
+      ]
+    },
+    {
+      "line": 36,
+      "text": "In one great galaxy",
+      "start_ms": 141117,
+      "end_ms": 142996,
+      "words": [
+        {
+          "text": "In",
+          "start_ms": 141117,
+          "end_ms": 141294
+        },
+        {
+          "text": "one",
+          "start_ms": 141300,
+          "end_ms": 141581
+        },
+        {
+          "text": "great",
+          "start_ms": 141581,
+          "end_ms": 141911
+        },
+        {
+          "text": "galaxy",
+          "start_ms": 141911,
+          "end_ms": 142996
+        }
+      ]
+    },
+    {
+      "line": 37,
+      "text": "The sky is open",
+      "start_ms": 144639,
+      "end_ms": 146007,
+      "words": [
+        {
+          "text": "The",
+          "start_ms": 144639,
+          "end_ms": 144788
+        },
+        {
+          "text": "sky",
+          "start_ms": 144788,
+          "end_ms": 145133
+        },
+        {
+          "text": "is",
+          "start_ms": 145150,
+          "end_ms": 145409
+        },
+        {
+          "text": "open",
+          "start_ms": 145409,
+          "end_ms": 146007
+        }
+      ]
+    },
+    {
+      "line": 38,
+      "text": "Let the light come through",
+      "start_ms": 147614,
+      "end_ms": 150140,
+      "words": [
+        {
+          "text": "Let",
+          "start_ms": 147614,
+          "end_ms": 147933
+        },
+        {
+          "text": "the",
+          "start_ms": 147955,
+          "end_ms": 148123
+        },
+        {
+          "text": "light",
+          "start_ms": 148123,
+          "end_ms": 148875
+        },
+        {
+          "text": "come",
+          "start_ms": 148942,
+          "end_ms": 149508
+        },
+        {
+          "text": "through",
+          "start_ms": 149580,
+          "end_ms": 150140
+        }
+      ]
+    },
+    {
+      "line": 39,
+      "text": "The universe has questions",
+      "start_ms": 150171,
+      "end_ms": 151721,
+      "words": [
+        {
+          "text": "The",
+          "start_ms": 150171,
+          "end_ms": 150411
+        },
+        {
+          "text": "universe",
+          "start_ms": 150482,
+          "end_ms": 150575
+        },
+        {
+          "text": "has",
+          "start_ms": 150575,
+          "end_ms": 151001
+        },
+        {
+          "text": "questions",
+          "start_ms": 151001,
+          "end_ms": 151721
+        }
+      ]
+    },
+    {
+      "line": 40,
+      "text": "And the data's there for you",
+      "start_ms": 152075,
+      "end_ms": 153823,
+      "words": [
+        {
+          "text": "And",
+          "start_ms": 152075,
+          "end_ms": 152237
+        },
+        {
+          "text": "the",
+          "start_ms": 152237,
+          "end_ms": 152408
+        },
+        {
+          "text": "data's",
+          "start_ms": 152408,
+          "end_ms": 152893
+        },
+        {
+          "text": "there",
+          "start_ms": 152920,
+          "end_ms": 153373
+        },
+        {
+          "text": "for",
+          "start_ms": 153418,
+          "end_ms": 153580
+        },
+        {
+          "text": "you",
+          "start_ms": 153580,
+          "end_ms": 153823
+        }
+      ]
+    },
+    {
+      "line": 41,
+      "text": "What pulls the galaxies together?",
+      "start_ms": 155959,
+      "end_ms": 159183,
+      "words": [
+        {
+          "text": "What",
+          "start_ms": 155959,
+          "end_ms": 156122
+        },
+        {
+          "text": "pulls",
+          "start_ms": 156122,
+          "end_ms": 156412
+        },
+        {
+          "text": "the",
+          "start_ms": 156412,
+          "end_ms": 156553
+        },
+        {
+          "text": "galaxies",
+          "start_ms": 156553,
+          "end_ms": 157600
+        },
+        {
+          "text": "together?",
+          "start_ms": 157600,
+          "end_ms": 159183
+        }
+      ],
+      "review_note": "Question mark shares token with next line."
+    },
+    {
+      "line": 42,
+      "text": "What drives the space between?",
+      "start_ms": 158921,
+      "end_ms": 161972,
+      "words": [
+        {
+          "text": "What",
+          "start_ms": 158921,
+          "end_ms": 159183
+        },
+        {
+          "text": "drives",
+          "start_ms": 159183,
+          "end_ms": 159621
+        },
+        {
+          "text": "the",
+          "start_ms": 159621,
+          "end_ms": 159788
+        },
+        {
+          "text": "space",
+          "start_ms": 159788,
+          "end_ms": 160202
+        },
+        {
+          "text": "between?",
+          "start_ms": 160321,
+          "end_ms": 161972
+        }
+      ],
+      "review_note": "Question marks share tokens with neighboring lines."
+    },
+    {
+      "line": 43,
+      "text": "We haven't found the answers",
+      "start_ms": 161812,
+      "end_ms": 163884,
+      "words": [
+        {
+          "text": "We",
+          "start_ms": 161812,
+          "end_ms": 161972
+        },
+        {
+          "text": "haven't",
+          "start_ms": 162053,
+          "end_ms": 162587
+        },
+        {
+          "text": "found",
+          "start_ms": 162609,
+          "end_ms": 163007
+        },
+        {
+          "text": "the",
+          "start_ms": 163007,
+          "end_ms": 163162
+        },
+        {
+          "text": "answers",
+          "start_ms": 163162,
+          "end_ms": 163884
+        }
+      ],
+      "review_note": "First word shares token with previous line."
+    },
+    {
+      "line": 44,
+      "text": "In everything we've seen",
+      "start_ms": 164259,
+      "end_ms": 166159,
+      "words": [
+        {
+          "text": "In",
+          "start_ms": 164259,
+          "end_ms": 164529
+        },
+        {
+          "text": "everything",
+          "start_ms": 164731,
+          "end_ms": 165534
+        },
+        {
+          "text": "we've",
+          "start_ms": 165552,
+          "end_ms": 165830
+        },
+        {
+          "text": "seen",
+          "start_ms": 165830,
+          "end_ms": 166159
+        }
+      ]
+    },
+    {
+      "line": 45,
+      "text": "So bring a better question",
+      "start_ms": 167222,
+      "end_ms": 169255,
+      "words": [
+        {
+          "text": "So",
+          "start_ms": 167222,
+          "end_ms": 167382
+        },
+        {
+          "text": "bring",
+          "start_ms": 167526,
+          "end_ms": 167886
+        },
+        {
+          "text": "a",
+          "start_ms": 167886,
+          "end_ms": 168173
+        },
+        {
+          "text": "better",
+          "start_ms": 168174,
+          "end_ms": 168615
+        },
+        {
+          "text": "question",
+          "start_ms": 168615,
+          "end_ms": 169255
+        }
+      ]
+    },
+    {
+      "line": 46,
+      "text": "And let the heavens show",
+      "start_ms": 169762,
+      "end_ms": 171635,
+      "words": [
+        {
+          "text": "And",
+          "start_ms": 169762,
+          "end_ms": 170002
+        },
+        {
+          "text": "let",
+          "start_ms": 170194,
+          "end_ms": 170520
+        },
+        {
+          "text": "the",
+          "start_ms": 170594,
+          "end_ms": 170814
+        },
+        {
+          "text": "heavens",
+          "start_ms": 170814,
+          "end_ms": 171315
+        },
+        {
+          "text": "show",
+          "start_ms": 171315,
+          "end_ms": 171635
+        }
+      ]
+    },
+    {
+      "line": 47,
+      "text": "Which of the things we thought we knew",
+      "start_ms": 172110,
+      "end_ms": 174418,
+      "words": [
+        {
+          "text": "Which",
+          "start_ms": 172110,
+          "end_ms": 172368
+        },
+        {
+          "text": "of",
+          "start_ms": 172368,
+          "end_ms": 172445
+        },
+        {
+          "text": "the",
+          "start_ms": 172445,
+          "end_ms": 172685
+        },
+        {
+          "text": "things",
+          "start_ms": 172753,
+          "end_ms": 173286
+        },
+        {
+          "text": "we",
+          "start_ms": 173286,
+          "end_ms": 173544
+        },
+        {
+          "text": "thought",
+          "start_ms": 173580,
+          "end_ms": 173859
+        },
+        {
+          "text": "we",
+          "start_ms": 173859,
+          "end_ms": 174098
+        },
+        {
+          "text": "knew",
+          "start_ms": 174098,
+          "end_ms": 174418
+        }
+      ]
+    },
+    {
+      "line": 48,
+      "text": "We didn't really know",
+      "start_ms": 175335,
+      "end_ms": 178762,
+      "words": [
+        {
+          "text": "We",
+          "start_ms": 175335,
+          "end_ms": 175495
+        },
+        {
+          "text": "didn't",
+          "start_ms": 175734,
+          "end_ms": 176714
+        },
+        {
+          "text": "really",
+          "start_ms": 177039,
+          "end_ms": 177977
+        },
+        {
+          "text": "know",
+          "start_ms": 178442,
+          "end_ms": 178762
+        }
+      ]
+    },
+    {
+      "line": 49,
+      "text": "The sky is open",
+      "start_ms": 199517,
+      "end_ms": 200771,
+      "words": [
+        {
+          "text": "The",
+          "start_ms": 199517,
+          "end_ms": 199599
+        },
+        {
+          "text": "sky",
+          "start_ms": 199599,
+          "end_ms": 200013
+        },
+        {
+          "text": "is",
+          "start_ms": 200026,
+          "end_ms": 200240
+        },
+        {
+          "text": "open",
+          "start_ms": 200240,
+          "end_ms": 200771
+        }
+      ]
+    },
+    {
+      "line": 50,
+      "text": "Come and look with me",
+      "start_ms": 202486,
+      "end_ms": 203791,
+      "words": [
+        {
+          "text": "Come",
+          "start_ms": 202486,
+          "end_ms": 202785
+        },
+        {
+          "text": "and",
+          "start_ms": 202785,
+          "end_ms": 203006
+        },
+        {
+          "text": "look",
+          "start_ms": 203006,
+          "end_ms": 203330
+        },
+        {
+          "text": "with",
+          "start_ms": 203330,
+          "end_ms": 203607
+        },
+        {
+          "text": "me",
+          "start_ms": 203607,
+          "end_ms": 203791
+        }
+      ]
+    },
+    {
+      "line": 51,
+      "text": "Three hundred million stars",
+      "start_ms": 204762,
+      "end_ms": 206807,
+      "words": [
+        {
+          "text": "Three",
+          "start_ms": 204762,
+          "end_ms": 205134
+        },
+        {
+          "text": "hundred",
+          "start_ms": 205134,
+          "end_ms": 205693
+        },
+        {
+          "text": "million",
+          "start_ms": 205693,
+          "end_ms": 206282
+        },
+        {
+          "text": "stars",
+          "start_ms": 206282,
+          "end_ms": 206807
+        }
+      ]
+    },
+    {
+      "line": 52,
+      "text": "In one great galaxy",
+      "start_ms": 206962,
+      "end_ms": 208808,
+      "words": [
+        {
+          "text": "In",
+          "start_ms": 206962,
+          "end_ms": 207089
+        },
+        {
+          "text": "one",
+          "start_ms": 207089,
+          "end_ms": 207329
+        },
+        {
+          "text": "great",
+          "start_ms": 207369,
+          "end_ms": 207750
+        },
+        {
+          "text": "galaxy",
+          "start_ms": 207750,
+          "end_ms": 208808
+        }
+      ]
+    },
+    {
+      "line": 53,
+      "text": "The sky is open",
+      "start_ms": 210471,
+      "end_ms": 211823,
+      "words": [
+        {
+          "text": "The",
+          "start_ms": 210471,
+          "end_ms": 210563
+        },
+        {
+          "text": "sky",
+          "start_ms": 210563,
+          "end_ms": 210974
+        },
+        {
+          "text": "is",
+          "start_ms": 210988,
+          "end_ms": 211239
+        },
+        {
+          "text": "open",
+          "start_ms": 211239,
+          "end_ms": 211823
+        }
+      ]
+    },
+    {
+      "line": 54,
+      "text": "Let the light come through",
+      "start_ms": 213418,
+      "end_ms": 215928,
+      "words": [
+        {
+          "text": "Let",
+          "start_ms": 213418,
+          "end_ms": 213694
+        },
+        {
+          "text": "the",
+          "start_ms": 213746,
+          "end_ms": 213923
+        },
+        {
+          "text": "light",
+          "start_ms": 213923,
+          "end_ms": 214705
+        },
+        {
+          "text": "come",
+          "start_ms": 214784,
+          "end_ms": 215320
+        },
+        {
+          "text": "through",
+          "start_ms": 215368,
+          "end_ms": 215928
+        }
+      ]
+    },
+    {
+      "line": 55,
+      "text": "The universe has questions",
+      "start_ms": 216003,
+      "end_ms": 217563,
+      "words": [
+        {
+          "text": "The",
+          "start_ms": 216003,
+          "end_ms": 216243
+        },
+        {
+          "text": "universe",
+          "start_ms": 216327,
+          "end_ms": 216423
+        },
+        {
+          "text": "has",
+          "start_ms": 216423,
+          "end_ms": 216843
+        },
+        {
+          "text": "questions",
+          "start_ms": 216843,
+          "end_ms": 217563
+        }
+      ]
+    },
+    {
+      "line": 56,
+      "text": "And the data's there for you",
+      "start_ms": 217847,
+      "end_ms": 219666,
+      "words": [
+        {
+          "text": "And",
+          "start_ms": 217847,
+          "end_ms": 218020
+        },
+        {
+          "text": "the",
+          "start_ms": 218020,
+          "end_ms": 218220
+        },
+        {
+          "text": "data's",
+          "start_ms": 218220,
+          "end_ms": 218729
+        },
+        {
+          "text": "there",
+          "start_ms": 218729,
+          "end_ms": 219213
+        },
+        {
+          "text": "for",
+          "start_ms": 219227,
+          "end_ms": 219426
+        },
+        {
+          "text": "you",
+          "start_ms": 219426,
+          "end_ms": 219666
+        }
+      ]
+    },
+    {
+      "line": 57,
+      "text": "Look a little wider",
+      "start_ms": 221554,
+      "end_ms": 222943,
+      "words": [
+        {
+          "text": "Look",
+          "start_ms": 221554,
+          "end_ms": 221843
+        },
+        {
+          "text": "a",
+          "start_ms": 221843,
+          "end_ms": 221987
+        },
+        {
+          "text": "little",
+          "start_ms": 221987,
+          "end_ms": 222324
+        },
+        {
+          "text": "wider",
+          "start_ms": 222324,
+          "end_ms": 222943
+        }
+      ]
+    },
+    {
+      "line": 58,
+      "text": "Look a little deeper",
+      "start_ms": 224358,
+      "end_ms": 225597,
+      "words": [
+        {
+          "text": "Look",
+          "start_ms": 224358,
+          "end_ms": 224594
+        },
+        {
+          "text": "a",
+          "start_ms": 224594,
+          "end_ms": 224674
+        },
+        {
+          "text": "little",
+          "start_ms": 224722,
+          "end_ms": 225117
+        },
+        {
+          "text": "deeper",
+          "start_ms": 225117,
+          "end_ms": 225597
+        }
+      ]
+    },
+    {
+      "line": 59,
+      "text": "Look again tomorrow",
+      "start_ms": 227084,
+      "end_ms": 228390,
+      "words": [
+        {
+          "text": "Look",
+          "start_ms": 227084,
+          "end_ms": 227361
+        },
+        {
+          "text": "again",
+          "start_ms": 227361,
+          "end_ms": 227750
+        },
+        {
+          "text": "tomorrow",
+          "start_ms": 227750,
+          "end_ms": 228390
+        }
+      ]
+    },
+    {
+      "line": 60,
+      "text": "There's more for us to see",
+      "start_ms": 228713,
+      "end_ms": 230784,
+      "words": [
+        {
+          "text": "There's",
+          "start_ms": 228713,
+          "end_ms": 228993
+        },
+        {
+          "text": "more",
+          "start_ms": 228993,
+          "end_ms": 229502
+        },
+        {
+          "text": "for",
+          "start_ms": 229502,
+          "end_ms": 229759
+        },
+        {
+          "text": "us",
+          "start_ms": 229759,
+          "end_ms": 230061
+        },
+        {
+          "text": "to",
+          "start_ms": 230061,
+          "end_ms": 230361
+        },
+        {
+          "text": "see",
+          "start_ms": 230456,
+          "end_ms": 230784
+        }
+      ]
+    },
+    {
+      "line": 61,
+      "text": "The sky is open",
+      "start_ms": 232291,
+      "end_ms": 233189,
+      "words": [
+        {
+          "text": "The",
+          "start_ms": 232291,
+          "end_ms": 232483
+        },
+        {
+          "text": "sky",
+          "start_ms": 232483,
+          "end_ms": 232974
+        },
+        {
+          "text": "is",
+          "start_ms": 232980,
+          "end_ms": 233189
+        },
+        {
+          "text": "open",
+          "start_ms": 233189,
+          "end_ms": 233189
+        }
+      ],
+      "review_note": "Zero-duration open. Verify sustained vowel manually."
+    },
+    {
+      "line": 62,
+      "text": "The sky is open",
+      "start_ms": 233189,
+      "end_ms": 240222,
+      "words": [
+        {
+          "text": "The",
+          "start_ms": 233189,
+          "end_ms": 238004
+        },
+        {
+          "text": "sky",
+          "start_ms": 238004,
+          "end_ms": 238413
+        },
+        {
+          "text": "is",
+          "start_ms": 238419,
+          "end_ms": 238694
+        },
+        {
+          "text": "open",
+          "start_ms": 238694,
+          "end_ms": 240222
+        }
+      ],
+      "review_note": "The first word is split over 4.8 seconds; likely alignment error. Verify final repeat by ear."
+    }
+  ]
+}
