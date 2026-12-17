@@ -1,6 +1,8 @@
 # The Sky Is Open
 
-[![A young observer in an orange hat looks into a telescope beneath a glowing spiral galaxy. The Sky Is Open.](deliver-v2/The%20Sky%20Is%20Open.jpg)](https://suno.com/song/7fc73665-8ca4-46a0-a301-655531a28846)
+[![A young observer in an orange hat looks into a telescope beneath a glowing spiral galaxy. The Sky Is Open.](deliver-v2/The%20Sky%20Is%20Open.jpg)](https://www.youtube.com/watch?v=UYOZ_RTfhP8)
+
+[▶ Watch the 4K music video on YouTube](https://www.youtube.com/watch?v=UYOZ_RTfhP8)
 
 **A music video for Nancy Grace Roman and the next person who asks a question.**
 
