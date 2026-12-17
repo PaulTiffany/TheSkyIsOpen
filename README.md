@@ -6,7 +6,21 @@
 
 **A music video for Nancy Grace Roman and the next person who asks a question.**
 
-[Listen on Suno](https://suno.com/song/7fc73665-8ca4-46a0-a301-655531a28846) · [Try Phone Science](https://github.com/PaulTiffany/PhoneScience) · [Explore Roman’s first images](https://science.nasa.gov/mission/roman-space-telescope/first-images/) · [Trace the footage](CREDITS.md)
+---
+
+## The sky is open. Come discover something!
+
+[![Phone Science — Do science from your phone.](phone-science.webp)](https://github.com/PaulTiffany/PhoneScience)
+
+**Do science from your phone. No coding skills needed.**
+
+Ask a question, run an experiment, and explore the evidence using GitHub. Free and open source; AI assistance is optional.
+
+### [Try Phone Science →](https://github.com/PaulTiffany/PhoneScience)
+
+---
+
+[Listen on Suno](https://suno.com/song/7fc73665-8ca4-46a0-a301-655531a28846) · [Explore Roman’s first images](https://science.nasa.gov/mission/roman-space-telescope/first-images/) · [Trace the footage](CREDITS.md)
 
 Nancy Grace Roman brought scientists together to make Hubble possible. In this film, a photograph of her with a telescope model gives way to the hands that built her namesake. The first moving shot waits until the singer reaches *mirror*.
 
@@ -43,7 +57,7 @@ The [production record](provenance/manifest.json) identifies the exact WAV, sour
 
 With Python 3.11 or later, run `python provenance/check.py` to verify the published assets and synchronization files in a clone. To identify a local copy of a master, pass its path as an argument. A streaming service’s re-encode will have a different hash.
 
-The [edit notes and renderer](v2/) document how the film was made. The large media files, original recording, individual family stills and supplied logo stay outside Git. The repository can verify those files if you have them.
+The [edit notes and renderer](v2/) document how the film was made. The large media files, original recording, individual family stills and original supplied logo stay outside Git. The repository can verify those files if you have them.
 
 ## Reuse
 
